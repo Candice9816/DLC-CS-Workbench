@@ -155,7 +155,7 @@
 
     function show(html) {
       document.open();
-      document.write(html);
+      document.write(html.replace(/<\/head>/i, '<style id="dlc-compass">@media(min-width:1100px){.topbar>.brand::after{content:"";position:absolute;left:calc(100% + clamp(40px,7vw,140px));top:50%;transform:translateY(-50%);width:30px;height:30px;pointer-events:none;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2036%2036%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23f7d387%22%20stroke-width%3D%221.5%22%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%2218%22%20r%3D%2215.5%22%2F%3E%3Cpath%20d%3D%22M18%203v4m0%2022v4M3%2018h4m22%200h4%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M27%209l-6%2012-6-6z%22%20fill%3D%22%23ffcd68%22%2F%3E%3Cpath%20d%3D%22M9%2027l6-12%206%206z%22%20fill%3D%22%23e7fbff%22%2F%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%2218%22%20r%3D%222%22%20fill%3D%22%23154555%22%20stroke%3D%22%23fff%22%2F%3E%3C%2Fsvg%3E")}}</style></head>'));
       document.close();
     }
 
